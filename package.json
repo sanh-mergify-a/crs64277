@@ -4,6 +4,7 @@
   "dependencies": {
     "lodash": "4.17.21",
     "lychee": "1.0.0",
-    "mango": "1.0.0"
+    "mango": "1.0.0",
+    "melon": "1.0.0"
   }
 }
