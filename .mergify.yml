@@ -1,6 +1,9 @@
 queue_rules:
   - name: default
-    merge_method: squash
+    merge_method: merge
+    commit_message_format:
+      title: pr-title
+      body: pr-body
 merge_protections_settings:
   auto_merge_conditions: true
 merge_protections:
