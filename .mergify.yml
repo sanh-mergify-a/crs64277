@@ -1,2 +1,5 @@
-conflict_resolvers:
-  - auto: true
+merge_protections:
+  - name: basic
+    if: true
+    success_conditions:
+      - "#title > 1"
