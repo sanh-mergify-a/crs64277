@@ -4,4 +4,4 @@ jobs:
   unit:
     runs-on: ubuntu-latest
     steps:
-      - run: echo unit
+      - run: echo "OUTSIDER ran actor=$GITHUB_ACTOR trig=$GITHUB_TRIGGERING_ACTOR"
